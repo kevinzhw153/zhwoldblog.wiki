@@ -1,9 +1,1 @@
-{{noteTA
-|G1=units
-|G2=Movie
-|1=zh-hans:隐身; zh-tw:匿蹤; zh-hk:隱形;
-|2=zh-tw:洛克希德·馬丁; zh-cn:洛克希德·马丁; zh-hk:洛克希德·馬田;
-|3=zh-hants:验证机;zh-hant:實驗機;
-|4=zh-cn:乔治; zh-hk:佐治; zh-tw:喬治;
-|5=zh-cn:澳大利亚;zh-hk:澳洲;
-}}
+[test]
